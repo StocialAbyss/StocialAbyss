@@ -18,33 +18,49 @@ I'm based in Singapore and study Applied Computing (FinTech) at SIT, with a Dipl
 
 I enjoy working across the data workflow: cleaning and validating data, exploring patterns, building models, and communicating findings. My interests sit at the intersection of **data analytics, applied AI, and financial technology**.
 
-Through internships at **ACRA** and **AIA**, I've worked on financial-risk machine learning, Python data workflows, and business process automation. I'm interested in opportunities where I can turn those skills into practical tools and useful insights.
+## Featured projects
 
-## Selected projects
+### 📉 [Quant Kings](https://github.com/StocialAbyss/quant-kings): Big Data Market Risk Pipeline
+A reproducible AWS EMR pipeline that turns **13.1 GB** of stock prices, GDELT news events, SEC filings and Wikinews history into a weekly **downside-risk watchlist for 505 S&P 500 stocks**. Uses HDFS, Hadoop Streaming, Hive on Tez, PySpark and Spark ML, with chronological train/validation/test splits and leakage controls.
+`AWS EMR` `PySpark` `Spark ML` `Hive` `Hadoop`
 
-| Project | What I worked on |
-| :--- | :--- |
-| **AI-assisted fraud analysis** | Using Claude AI agents to support data analysis and investigate potential fraud patterns. |
-| **Equity screening & portfolio analysis** | Using Python notebooks to clean financial data, compare companies through composite scoring, and explore portfolio allocation. |
-| **Airline review sentiment analysis** | Building an NLP classification model with Python and Pandas, and evaluating results using precision, recall, and F1-score. |
-| **MRT route planner** | Applying Dijkstra's algorithm in a Python/Tkinter application to find routes by journey time, stops, and transfers. |
+### 🏠 [RoofLens SG](https://github.com/BlueberryDealer/INF2003-RoofLens-SG): HDB Resale Decision Support
+Ranks HDB buildings by budget, priorities and commute, using **988k resale transactions**. Buyers can describe what they want in one sentence, and AI turns it into search filters. Built on a normalised PostgreSQL/PostGIS schema with partitioning, row-level security and an OLAP cube, alongside MongoDB for reviews, amenities and search events.
+`PostgreSQL` `PostGIS` `MongoDB` `FastAPI` `React`
+
+### ♿ [InclusiveSpace](https://github.com/StocialAbyss/inclusivespace): Accessible Room Booking
+A full-stack booking platform for accessible rooms, with OTP login, live slot availability, Stripe payments, saved accessibility profiles, and an **AI assistant that recommends rooms that are actually free** using live database data.
+`PHP` `MySQL` `JavaScript` `Stripe` `OpenAI API`
+
+### 🎮 [Breathless](https://github.com/StocialAbyss/breathless): Anti-Smoking Survival Game
+A 2D survival game about smoking, vaping and K-pods, built on a **custom Java game engine** over libGDX. Quiz checkpoints on health effects and Singapore's vaping laws gate each difficulty level. It uses Factory, Observer and Strategy patterns with component-based entities.
+`Java` `libGDX` `OOP` `Design Patterns`
+
+### 💸 [KiasuKash](https://github.com/StocialAbyss/kiasu-kash): Telegram Expense Tracker
+"Text Uncle what you spent." A Telegram bot that logs your spending into a Google Sheet in your own Drive.
+`Python` `Telegram Bot API` `Google Sheets` `Vercel`
+
+## More projects
+
+| Project | What it does | Tech |
+| :--- | :--- | :--- |
+| [Fraud Review Platform](https://github.com/BlueberryDealer/fraud-review-platform) | AI-assisted fraud analysis, using Claude AI agents to support data analysis and investigate potential fraud patterns | Python, AI agents |
+| [MRT Route Finder](https://github.com/StocialAbyss/MRT-Route-Finder) | Plans Singapore MRT routes with Dijkstra's algorithm, by fastest time, fewest stops or fewest transfers | Python, Tkinter, NetworkX |
+| [HDB Resale Price Analysis](https://github.com/StocialAbyss/singapore-hdb-resale-analysis) | Explores and visualises Singapore HDB resale price trends | Python, data visualisation |
+| [Airline Review Sentiment Analysis](https://github.com/StocialAbyss/Airline-Review-Sentiment-Analysis) | NLP sentiment classifier for airline reviews, evaluated with precision, recall and F1 | Python, Pandas, NLP |
+| [Personal Website](https://github.com/StocialAbyss/personal_website) | My portfolio site, with projects and a photography film strip | Next.js, TypeScript, Tailwind |
 
 ## Technologies I've worked with
 
 | Area | Languages & tools |
 | :--- | :--- |
-| **Programming** | Python, SQL, R, Java, C# |
-| **Data & machine learning** | Pandas, data cleaning, ETL workflows, data quality checks, NLP, model evaluation, Dataiku |
+| **Programming** | Python, SQL, Java, R, PHP, JavaScript / TypeScript, C# |
+| **Data & ML** | Pandas, PySpark, Spark ML, NLP, model evaluation, ETL workflows, data quality checks, Dataiku |
+| **Big data & cloud** | AWS (EMR, S3), Hadoop, HDFS, Hive, Vercel, Docker |
+| **Databases** | PostgreSQL / PostGIS, MySQL, MongoDB |
+| **Web & apps** | FastAPI, React, Next.js, Tailwind, Bootstrap, libGDX |
 | **Analytics & visualisation** | Power BI, Tableau, Excel, ggplot2 |
-| **Development & automation** | Git, Jupyter, Quarto, Google Apps Script |
-
-## Experience
-
-**Accounting and Corporate Regulatory Authority (ACRA) · Machine Learning Intern**  
-Worked on Python data ingestion and transformation, financial-risk models, feature engineering, and data quality validation.
-
-**AIA · FinTech Intern**  
-Built a Google Sheets and Apps Script outreach workflow with scheduled emails, reply tracking, and follow-ups.
+| **Tools** | Git, Jupyter, Quarto, Google Apps Script |
 
 ## What I'm exploring
 
